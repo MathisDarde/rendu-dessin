@@ -1,0 +1,17 @@
+{
+  "name": "rendu-dessin",
+  "version": "1.0.0",
+  "description": "Genuary 2025 — 32 generative sketches, non-AI chatbot, zine builder.",
+  "main": "capture-sketches.js",
+  "scripts": {
+    "capture": "node capture-sketches.js",
+    "zine": "node build-zine.js"
+  },
+  "keywords": [],
+  "author": "Mathis Darde",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer": "^24.36.1"
+  }
+}

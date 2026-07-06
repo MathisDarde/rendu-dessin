@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MATHIS DARDÉ // GENUARY 2025 // 32 SKETCHES + NON-AI BOT</title>
+    <meta
+      name="description"
+      content="32 daily generative sketches from Genuary 2025 by Mathis Dardé — plus a non-AI chatbot that talks about the work."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='56'%3E%E2%96%88%3C/text%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        --bg: #0a0908;
+        --ink: #f3ede4;
+        --red: #e0263f;
+        --red-dim: #7a1120;
+        --line: #2a2724;
+        --paper: #eae3d6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Times New Roman", Times, serif;
+      }
+      body {
+        background:
+          radial-gradient(
+            1100px 550px at 85% -10%,
+            #1a0507 0%,
+            transparent 60%
+          ),
+          radial-gradient(900px 700px at -10% 20%, #0f0d0a 0%, transparent 60%),
+          repeating-linear-gradient(
+            0deg,
+            rgba(255, 255, 255, 0.02) 0 1px,
+            transparent 1px 3px
+          ),
+          var(--bg);
+        overflow-x: hidden;
+      }
+      a {
+        color: var(--red);
+        text-decoration: underline;
+        text-decoration-style: dotted;
+      }
+      a:hover {
+        color: var(--bg);
+        background: var(--red);
+        text-decoration: none;
+      }
+
+      /* TOP MARQUEE */
+      .marquee {
+        background: var(--red);
+        color: #0a0908;
+        border-bottom: 2px solid #000;
+        white-space: nowrap;
+        overflow: hidden;
+        font-family: "Courier New", monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: 13px;
+        padding: 6px 0;
+        font-weight: 700;
+        position: sticky;
+        top: 0;
+        z-index: 50;
+      }
+      .marquee span {
+        display: inline-block;
+        padding-left: 100%;
+        animation: scroll 42s linear infinite;
+      }
+      @keyframes scroll {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-100%);
+        }
+      }
+
+      /* HERO */
+      .hero {
+        position: relative;
+        padding: 60px 20px 30px;
+        border-bottom: 1px dashed var(--line);
+      }
+      .hero h1 {
+        font-family: "Arial Narrow", Impact, sans-serif;
+        font-weight: 900;
+        font-size: clamp(46px, 11vw, 164px);
+        line-height: 0.86;
+        margin: 0;
+        letter-spacing: -0.01em;
+        color: var(--paper);
+        text-shadow:
+          5px 5px 0 var(--red),
+          10px 10px 0 var(--red-dim);
+        transform: rotate(-0.8deg);
+      }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--red);
+        text-shadow: 5px 5px 0 var(--line);
+      }
+      .hero .sub {
+        margin-top: 24px;
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        font-family: "Courier New", monospace;
+        font-size: 13px;
+        color: #b8b0a4;
+      }
+      .hero .sub b {
+        color: var(--red);
+      }
+      .stamp {
+        position: absolute;
+        top: 30px;
+        right: 20px;
+        border: 2px solid var(--red);
+        color: var(--red);
+        padding: 8px 12px;
+        font-family: "Courier New", monospace;
+        font-weight: 700;
+        transform: rotate(6deg);
+        font-size: 13px;
+        letter-spacing: 0.1em;
+      }
+      .blob {
+        position: absolute;
+        left: -40px;
+        bottom: -50px;
+        width: 220px;
+        height: 220px;
+        background: var(--red-dim);
+        border-radius: 50%;
+        mix-blend-mode: screen;
+        filter: blur(6px);
+        opacity: 0.55;
+        animation: float 9s ease-in-out infinite alternate;
+      }
+      @keyframes float {
+        to {
+          transform: translate(30px, -24px) scale(1.08);
+        }
+      }
+
+      /* RIBBON LINKS */
+      .ribbon {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: #110f0d;
+        font-family: "Courier New", monospace;
+      }
+      .ribbon a {
+        padding: 14px 18px;
+        color: var(--ink);
+        text-decoration: none;
+        border-right: 1px solid var(--line);
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        flex: 1 1 auto;
+        text-align: center;
+      }
+      .ribbon a:hover {
+        background: var(--red);
+        color: #0a0908;
+      }
+
+      h2.section {
+        font-family: "Arial Narrow", Impact, sans-serif;
+        font-weight: 900;
+        font-size: clamp(26px, 4.5vw, 50px);
+        margin: 40px 20px 10px;
+        text-transform: uppercase;
+      }
+      h2.section .num {
+        color: var(--red);
+        font-family: "Courier New", monospace;
+        font-size: 0.5em;
+        vertical-align: top;
+      }
+
+      /* CHATBOT */
+      .chat-wrap {
+        margin: 0 20px 30px;
+        border: 2px solid var(--red);
+        position: relative;
+        background: #000;
+      }
+      .chat-wrap::before {
+        content: "// NON-AI CHATBOT — RIVESCRIPT";
+        position: absolute;
+        top: -12px;
+        left: 14px;
+        background: var(--bg);
+        color: var(--red);
+        padding: 0 10px;
+        font-family: "Courier New", monospace;
+        font-size: 12px;
+      }
+      .chat-wrap iframe {
+        width: 100%;
+        height: 640px;
+        border: 0;
+        display: block;
+        background: #000;
+      }
+      .chat-hint {
+        font-family: "Courier New", monospace;
+        font-size: 12px;
+        color: #7a7266;
+        padding: 8px 10px;
+        border-top: 1px dashed var(--line);
+      }
+
+      /* SKETCH GRID */
+      .grid {
+        display: grid;
+        gap: 14px;
+        padding: 0 20px 60px;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      }
+      .tile {
+        position: relative;
+        border: 1px solid var(--line);
+        background: #000;
+        overflow: hidden;
+        aspect-ratio: 1/1;
+        transition: transform 0.2s ease;
+      }
+      .tile:hover {
+        transform: translate(-3px, -3px);
+        box-shadow: 6px 6px 0 var(--red);
+      }
+      .tile iframe {
+        width: 200%;
+        height: 200%;
+        border: 0;
+        transform: scale(0.5);
+        transform-origin: top left;
+        pointer-events: none;
+        background: #000;
+      }
+      .tile .label {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        padding: 6px 10px;
+        background: rgba(0, 0, 0, 0.85);
+        color: var(--paper);
+        font-family: "Courier New", monospace;
+        font-size: 12px;
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .tile .label b {
+        color: var(--red);
+      }
+      .tile .open {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        background: rgba(224, 38, 63, 0.88);
+        color: #0a0908;
+        font-family: "Arial Narrow", Impact, sans-serif;
+        font-weight: 900;
+        font-size: 28px;
+        letter-spacing: 0.1em;
+        transition: opacity 0.15s;
+      }
+      .tile:hover .open {
+        opacity: 1;
+      }
+
+      /* ABOUT */
+      .about {
+        margin: 40px 20px;
+        padding: 30px;
+        border: 2px dashed var(--line);
+        background: #0d0c0a;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+      .about h3 {
+        font-family: "Arial Narrow", Impact, sans-serif;
+        font-weight: 900;
+        font-size: 30px;
+        margin: 0 0 10px;
+        color: var(--red);
+      }
+      .about p,
+      .about li {
+        font-size: 15px;
+        line-height: 1.5;
+        color: #d8d1c4;
+      }
+      .about ul {
+        padding-left: 18px;
+      }
+      @media (max-width: 720px) {
+        .about {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 30px 20px;
+        font-family: "Courier New", monospace;
+        font-size: 12px;
+        color: #847c70;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+      footer b {
+        color: var(--red);
+      }
+
+      hr.glitch {
+        border: 0;
+        height: 5px;
+        background: repeating-linear-gradient(
+          90deg,
+          var(--red) 0 10px,
+          var(--line) 10px 20px
+        );
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="marquee">
+      <span
+        >★ GENUARY 2025 ★ 32 SKETCHES ★ DAILY GENERATIVE CODE ★ NON-AI CHATBOT
+        INSIDE ★ TYPE "HELP" OR "LIST" ★ HANDMADE BY MATHIS DARDÉ ★ SCROLL DOWN
+        ★ SCROLL DOWN ★ SCROLL DOWN ★
+      </span>
+    </div>
+
+    <header class="hero">
+      <span class="stamp">DRAFT // 2025</span>
+      <h1>MAT<em>HIS</em><br />DAR<em>DÉ</em></h1>
+      <div class="sub">
+        <span><b>32</b> SKETCHES</span>
+        <span><b>VANILLA JS</b> + <b>SVG</b></span>
+        <span><b>NON-AI</b> CHATBOT (RIVESCRIPT)</span>
+        <span><b>GENUARY</b> 2025</span>
+        <span><b>IIM PARIS</b></span>
+      </div>
+      <div class="blob"></div>
+    </header>
+
+    <nav class="ribbon">
+      <a href="#chat">[ TALK_TO_THE_BOT ]</a>
+      <a href="#grid">[ BROWSE_32_SKETCHES ]</a>
+      <a href="#about">[ ABOUT_ME ]</a>
+      <a href="https://github.com/MathisDarde" target="_blank" rel="noopener"
+        >[ GITHUB ↗ ]</a
+      >
+      <a href="mailto:dardemathis@gmail.com">[ MAIL ↗ ]</a>
+    </nav>
+
+    <hr class="glitch" />
+
+    <h2 class="section" id="chat">
+      <span class="num">[01]</span> TALK TO THE TERMINAL
+    </h2>
+    <div class="chat-wrap">
+      <iframe
+        src="chatbot/index.html"
+        title="Genuary terminal chatbot"
+        loading="lazy"
+      ></iframe>
+      <div class="chat-hint">
+        → try: <code>help</code> · <code>list</code> · <code>show 7</code> ·
+        <code>tell me about sketch 12</code> · <code>favorite</code>
+      </div>
+    </div>
+
+    <hr class="glitch" />
+
+    <h2 class="section" id="grid">
+      <span class="num">[02]</span> 32 LIVE SKETCHES
+    </h2>
+    <div class="grid" id="sketch-grid"></div>
+
+    <hr class="glitch" />
+
+    <section class="about" id="about">
+      <div>
+        <h3>// ABOUT_ME</h3>
+        <p>
+          I'm <b>Mathis Dardé</b> — student at IIM Paris, building things in
+          code.
+        </p>
+        <p>
+          This site is my Genuary 2025 run: 32 daily generative sketches written
+          in plain <b>JavaScript / SVG</b>, plus a hand-made non-AI chatbot that
+          knows the work and can show any sketch on command.
+        </p>
+        <ul>
+          <li>
+            Email —
+            <a href="mailto:dardemathis@gmail.com">dardemathis@gmail.com</a>
+          </li>
+          <li>
+            GitHub —
+            <a
+              href="https://github.com/MathisDarde"
+              target="_blank"
+              rel="noopener"
+              >@MathisDarde</a
+            >
+          </li>
+          <li>School — IIM Paris (Dessin / Code class)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>// ABOUT_GENERATIVE_ART</h3>
+        <p>
+          Generative art is code that draws. You write the rules and randomness
+          writes the picture. It sits between math, programming, and graphic
+          design — and it never paints the same canvas twice.
+        </p>
+        <p>
+          <b>Genuary</b> is a yearly community challenge: one prompt per day, 31
+          days of January, anything goes as long as it's generated. This site is
+          my run.
+        </p>
+        <p>
+          The chatbot above is intentionally <b>not AI</b> — it's
+          pattern-matching (<a
+            href="https://www.rivescript.com/"
+            target="_blank"
+            rel="noopener"
+            >RiveScript</a
+          >) — a deliberate counterpoint to LLM-everything.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2025 MATHIS DARDÉ — <b>HAND CODED</b> / NO BUILD STEP</span>
+      <span
+        >SOURCE →
+        <a href="https://github.com/MathisDarde" target="_blank" rel="noopener"
+          >github.com/MathisDarde</a
+        ></span
+      >
+    </footer>
+
+    <script>
+      const grid = document.getElementById("sketch-grid");
+      const titles = {
+        0: "RADIAL SPIRE",
+        1: "ONE RED THREAD",
+        2: "40,000 REDS",
+        3: "THE WOBBLE CIRCLE",
+        4: "ONE UNBROKEN LINE",
+        5: 'SPELL "MORE"',
+        6: "THE STILL DOT",
+        7: "MELTING ORDER",
+        8: "SHADOWS FACING THE SUN",
+        9: "PLOTS WITH NOTHING PLANTED",
+        10: "THE FOLD LINE",
+        11: "THE MIRROR TEAR",
+        12: "CREEPING DRIFT",
+        13: "ONE-LINE THICKET",
+        14: "HANDMADE STATIC",
+        15: "GHOST SHAPES",
+        16: "ALL LINES BUT ONE",
+        17: "THE UNEVEN VIGNETTE",
+        18: "RELUCTANT NEIGHBORS",
+        19: "DEAD-END STREETS",
+        20: "TILES THAT FLINCH",
+        21: "ROW BY ROW, OFF BY A HAIR",
+        22: "A WEATHER REPORT IN ONE SHAPE",
+        23: 'RED SAYS "COLD"',
+        24: "NINETY LINES, ONE LIAR",
+        25: "THE INWARD TIDE",
+        26: "WHISPER NETWORK",
+        27: "THE PAUSE BUTTON",
+        28: "TWO TEXTURES, ONE SEAM",
+        29: "THE REPEATED GUEST",
+        30: "TRIANGLES KEEPING DISTANCE",
+        31: "OBJECTS ERASED, SHADOWS KEPT",
+      };
+      for (let i = 0; i <= 31; i++) {
+        const a = document.createElement("a");
+        a.href = `sketch-${i}/index.html`;
+        a.className = "tile";
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.innerHTML = `
+      <iframe src="sketch-${i}/index.html" loading="lazy" sandbox="allow-scripts" title="sketch ${i}"></iframe>
+      <div class="open">OPEN ↗</div>
+      <div class="label"><b>SKETCH ${String(i).padStart(2, "0")}</b><span>${titles[i] || ""}</span></div>
+    `;
+        grid.appendChild(a);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+! version = 2.0
+
+// HSL Color System
++ [*] hsl [*]
+- HSL COLOR SYSTEM (RED FAMILY):\n\n`hsl(HUE, SATURATION%, LIGHTNESS%)`\n\nHUE LOCKED TO 350-360 (RED WEDGE OF THE WHEEL).\n\nSATURATION: 60-90%\nLIGHTNESS: 2-65% (DARK CHARCOAL TO HOT RED)\n\nUSED IN SKETCHES: 1, 2, 7, 9, 12, 20, 21, 23, 26, 29
+
++ [*] color* system [*]
+@ hsl
+
++ [*] hue [*]
+@ hsl
+
++ [*] saturation [*]
+@ hsl
+
++ [*] red palette [*]
+@ hsl
+
+// Gaussian Blur / Glow
++ [*] blur [*]
+- GAUSSIAN BLUR / GLOW TECHNIQUE:\n\nSVG FILTER DEFINITION:\n`<filter id="glow">`\n`  <feGaussianBlur stdDeviation="6"/>`\n`</filter>`\n\nUSAGE:\n`<rect ... filter="url(#glow)"/>`\n\nUSED FOR: THE SINGLE RED THREAD, GLOWING DOTS, ONE-LINE PATHS
+
++ [*] glow [*]
+@ blur
+
++ [*] gaussian [*]
+@ blur
+
++ [*] filter [*]
+@ blur
+
+// Opacity Layers
++ [*] opacity [*]
+- OPACITY / GHOST LAYERING:\n\nHSLA FORMAT:\n`hsla(H, S%, L%, ALPHA)`\n  ALPHA: 0 = INVISIBLE, 1 = SOLID\n\nSTRATEGY:\n1. STACK MANY LOW-ALPHA SHAPES\n2. LET OVERLAPS BUILD DENSITY\n3. NOTHING READS UNTIL SHAPES PILE UP\n\nSKETCH 15 EXAMPLE:\n`alpha = 0.015 + random() * 0.035`
+
++ [*] alpha [*]
+@ opacity
+
++ [*] transparency [*]
+@ opacity
+
++ [*] layer* [*]
+@ opacity
+
+// Gradients
++ [*] gradient [*]
+- GRADIENT TECHNIQUE:\n\nRADIAL AND LINEAR SVG GRADIENTS DEFINED IN `<defs>`\nAND REFERENCED VIA `fill="url(#id)"`.\n\nUSED FOR: BACKGROUND VIGNETTES, RED BLEED EDGES,\nTHE "RED SAYS COLD" TYPOGRAPHY FILL.
+
++ [*] defs [*]
+@ gradient
+
+// Noise
++ [*] noise [*]
+- HAND-ROLLED NOISE (NO LIBRARY):\n\nSINE-HASH PSEUDO-RANDOM FUNCTION:\n`hash(x,y) = frac(sin(x*127.1+y*311.7)*43758.5453)`\n\nSTACKED 4 OCTAVES AT HALVING AMPLITUDE\nFOR A GRAINY GRAYSCALE FIELD.\n\nUSED IN: SKETCH 14 (HANDMADE STATIC)
+
++ [*] hash [*]
+@ noise
+
++ [*] octave* [*]
+@ noise
+
+// Particle simulation
++ [*] particle* [*]
+- BAKED PARTICLE SIMULATION:\n\n40 PAIRWISE-REPULSION STEPS COMPUTED\nBEFORE THE FINAL FRAME IS EVER DRAWN.\n\nNO ANIMATION LOOP — THE MOTION HAPPENS\nENTIRELY OFFSCREEN, THEN FREEZES.\n\nUSED IN: SKETCH 18 (RELUCTANT NEIGHBORS)
+
++ [*] repuls* [*]
+@ particle*
+
++ [*] simulation [*]
+@ particle*
+
++ [*] svg [*]
+- WHY SVG INSTEAD OF CANVAS:\n\nEVERY SKETCH BUILDS UP TWO STRINGS —\nONE FOR `<defs>`, ONE FOR THE DRAWING —\nTHEN INJECTS THEM INTO A LIVE `<svg>` ELEMENT.\n\nRESULT: INFINITELY ZOOMABLE, EXPORTABLE WITH THE "E" KEY.

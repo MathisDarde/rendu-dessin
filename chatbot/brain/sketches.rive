@@ -1,0 +1,321 @@
+! version = 2.0
+
+// Sketch 0 - Radial Spire
++ [*] sketch 0 [*]
+- SKETCH 0: RADIAL SPIRE (BASE)\n\n16 CONCENTRIC ROTATED HEXAGONS GROWING\nOUTWARD FROM CENTER, ALTERNATING RED AND CHARCOAL.\n\nEACH RING SCALES BY `x1.155` AND ROTATES BY `0.19` RADIANS.\n\nSPOKES CONNECT CENTER TO THE OUTERMOST RING.[SKETCH:0]
+
++ [*] sketch0 [*]
+@ sketch 0
+
++ [*] spire [*]
+@ sketch 0
+
+// Sketch 1 - One Red Thread
++ [*] sketch 1 [*]
+- SKETCH 1: ONE RED THREAD\n\n24x14 GRID OF GRAY OUTLINED CELLS.\nEXACTLY ONE CELL IS OUTLINED IN BLAZING RED\nWITH A GAUSSIAN GLOW FILTER.\n\nTOTAL: 336 CELLS. ONE THREAD.[SKETCH:1]
+
++ [*] sketch1 [*]
+@ sketch 1
+
++ [*] thread [*]
+@ sketch 1
+
+// Sketch 2 - 40,000 Reds
++ [*] sketch 2 [*]
+- SKETCH 2: 40,000 REDS\n\n200x200 PIXEL GRID. EVERY CELL'S HUE AND\nLIGHTNESS ARE NUDGED BY THE GOLDEN RATIO STEP\nSO NO TWO REDS ARE EVER EXACTLY EQUAL.\n\nTOTAL: 40,000 UNIQUE SHADES OF RED.[SKETCH:2]
+
++ [*] sketch2 [*]
+@ sketch 2
+
++ [*] 40000 [*]
+@ sketch 2
+
+// Sketch 3 - The Wobble Circle
++ [*] sketch 3 [*]
+- SKETCH 3: THE WOBBLE CIRCLE\n\nA PERFECT CIRCLE OUTLINE MADE OF 260\nSKEWED BRICK "PIXELS" INSTEAD OF SMOOTH ARCS.\n\nSKEW CONSTANT: `7px` PER BRICK.[SKETCH:3]
+
++ [*] sketch3 [*]
+@ sketch 3
+
++ [*] wobble [*]
+@ sketch 3
+
+// Sketch 4 - One Unbroken Line
++ [*] sketch 4 [*]
+- SKETCH 4: ONE UNBROKEN LINE\n\nA SINGLE SPIROGRAPH-LIKE PATH, 2400 POINTS LONG,\nBUILT FROM STACKED SIN/COS FREQUENCIES.\n\nNO SECOND STROKE ANYWHERE ON THE CANVAS.[SKETCH:4]
+
++ [*] sketch4 [*]
+@ sketch 4
+
++ [*] unbroken [*]
+@ sketch 4
+
+// Sketch 5 - Spell "More"
++ [*] sketch 5 [*]
+- SKETCH 5: SPELL "MORE"\n\nSMALL RED CIRCLES ARRANGED ON A 5x7 BITMAP FONT\nGRID TO SPELL THE WORD "MORE" — THE OPPOSITE\nOF A MINIMALIST PROMPT.[SKETCH:5]
+
++ [*] sketch5 [*]
+@ sketch 5
+
++ [*] more [*]
+@ sketch 5
+
+// Sketch 6 - The Still Dot
++ [*] sketch 6 [*]
+- SKETCH 6: THE STILL DOT\n\nAN INFINITE 64px GRID WITH ONE GLOWING RED DOT\nPLACED DELIBERATELY HALF A CELL OFF-GRID.[SKETCH:6]
+
++ [*] sketch6 [*]
+@ sketch 6
+
++ [*] still dot [*]
+@ sketch 6
+
+// Sketch 7 - Melting Order
++ [*] sketch 7 [*]
+- SKETCH 7: MELTING ORDER\n\n40x22 GRID. LEFT EDGE IS PERFECTLY ORDERED.\nJITTER GROWS QUADRATICALLY TOWARD THE RIGHT EDGE\nUNTIL THE GRID DISSOLVES INTO NOISE.[SKETCH:7]
+
++ [*] sketch7 [*]
+@ sketch 7
+
++ [*] melting [*]
+@ sketch 7
+
+// Sketch 8 - Shadows Facing The Sun
++ [*] sketch 8 [*]
+- SKETCH 8: SHADOWS FACING THE SUN\n\nTHREE BLOCKS CAST SHADOWS TOWARD THE LIGHT\nSOURCE INSTEAD OF AWAY FROM IT — PHYSICS\nDELIBERATELY BROKEN.[SKETCH:8]
+
++ [*] sketch8 [*]
+@ sketch 8
+
++ [*] wrong shadow* [*]
+@ sketch 8
+
+// Sketch 9 - Plots With Nothing Planted
++ [*] sketch 9 [*]
+- SKETCH 9: PLOTS WITH NOTHING PLANTED\n\n8x5 GRID OF DOUBLE-BORDERED EMPTY PLOTS.\nONLY ONE PLOT HAS ANYTHING IN IT: A HAND-DRAWN\nRED "X" MARKING A SINGLE RANDOM CELL.[SKETCH:9]
+
++ [*] sketch9 [*]
+@ sketch 9
+
++ [*] plots [*]
+@ sketch 9
+
+// Sketch 10 - The Fold Line
++ [*] sketch 10 [*]
+- SKETCH 10: THE FOLD LINE\n\n420 POINTS TRANSITION FROM A TIGHT SPIRAL AT THE\nTOP TO SCATTERED DUST AT THE BOTTOM. THE "FOLD"\nAMOUNT IS TIED DIRECTLY TO VERTICAL POSITION.[SKETCH:10]
+
++ [*] sketch10 [*]
+@ sketch 10
+
++ [*] fold line [*]
+@ sketch 10
+
+// Sketch 11 - The Mirror Tear
++ [*] sketch 11 [*]
+- SKETCH 11: THE MIRROR TEAR\n\nTHE CANVAS IS MIRRORED DOWN THE CENTER SEAM,\nEXCEPT FOR ONE HORIZONTAL BAND WHERE THE\nMIRRORING DELIBERATELY GLITCHES AND TEARS.[SKETCH:11]
+
++ [*] sketch11 [*]
+@ sketch 11
+
++ [*] mirror tear [*]
+@ sketch 11
+
+// Sketch 12 - Creeping Drift
++ [*] sketch 12 [*]
+- SKETCH 12: CREEPING DRIFT\n\n30 COLUMNS OF BRICKS. EACH COLUMN ACCUMULATES\nA GROWING VERTICAL OFFSET SO THE TILING CREEPS\nOUT OF ALIGNMENT ROW BY ROW.[SKETCH:12]
+
++ [*] sketch12 [*]
+@ sketch 12
+
++ [*] drift [*]
+@ sketch 12
+
+// Sketch 13 - One-Line Thicket
++ [*] sketch 13 [*]
+- SKETCH 13: ONE-LINE THICKET\n\nFOUR RECURSIVE THORNY BUSHES. EACH BUSH IS ONE\nCONTINUOUS SVG PATH, 7 LEVELS DEEP, BRANCHING\nAT RANDOM ANGLES.\n\nMY FAVORITE OF THE 32.[SKETCH:13]
+
++ [*] sketch13 [*]
+@ sketch 13
+
++ [*] thicket [*]
+@ sketch 13
+
+// Sketch 14 - Handmade Static
++ [*] sketch 14 [*]
+- SKETCH 14: HANDMADE STATIC\n\nA HAND-ROLLED 4-OCTAVE NOISE FIELD, NO LIBRARY.\nTHE ONLY FULLY GRAYSCALE SKETCH IN THE SET —\nA DELIBERATE PAUSE FROM RED.[SKETCH:14]
+
++ [*] sketch14 [*]
+@ sketch 14
+
++ [*] static [*]
+@ sketch 14
+
+// Sketch 15 - Ghost Shapes
++ [*] sketch 15 [*]
+- SKETCH 15: GHOST SHAPES\n\n260 SHAPES AT 1.5-5% OPACITY, SCATTERED AND\nROTATED. INVISIBLE ALONE — ONLY VISIBLE WHERE\nMANY OVERLAP.[SKETCH:15]
+
++ [*] sketch15 [*]
+@ sketch 15
+
++ [*] ghost* [*]
+@ sketch 15
+
+// Sketch 16 - All Lines But One
++ [*] sketch 16 [*]
+- SKETCH 16: ALL LINES BUT ONE\n\nA DENSE FIELD OF STRAIGHT VERTICAL LINES, 6px\nAPART. ONE RANDOM LINE IS REPLACED BY A GLOWING\nRED SINE CURVE.[SKETCH:16]
+
++ [*] sketch16 [*]
+@ sketch 16
+
++ [*] lines but one [*]
+@ sketch 16
+
+// Sketch 17 - The Uneven Vignette
++ [*] sketch 17 [*]
+- SKETCH 17: THE UNEVEN VIGNETTE\n\nAN OFF-CENTER RADIAL VIGNETTE PAIRED WITH A\nRED BLEED GRADIENT LEAKING IN FROM ONE EDGE.[SKETCH:17]
+
++ [*] sketch17 [*]
+@ sketch 17
+
++ [*] vignette [*]
+@ sketch 17
+
+// Sketch 18 - Reluctant Neighbors
++ [*] sketch 18 [*]
+- SKETCH 18: RELUCTANT NEIGHBORS\n\n44 PARTICLES REPEL EACH OTHER OVER 40 BAKED\nSIMULATION STEPS BEFORE THE FINAL STATIC FRAME\nIS DRAWN. NO LIVE ANIMATION.[SKETCH:18]
+
++ [*] sketch18 [*]
+@ sketch 18
+
++ [*] neighbors [*]
+@ sketch 18
+
+// Sketch 19 - Dead-End Streets
++ [*] sketch 19 [*]
+- SKETCH 19: DEAD-END STREETS\n\n16 RANDOM-WALK "STREETS" WANDER THE CANVAS.\nEVERY SINGLE ONE ENDS AT A CUL-DE-SAC MARKER.\nNONE OF THEM GO ANYWHERE.[SKETCH:19]
+
++ [*] sketch19 [*]
+@ sketch 19
+
++ [*] dead end* [*]
+@ sketch 19
+
+// Sketch 20 - Tiles That Flinch
++ [*] sketch 20 [*]
+- SKETCH 20: TILES THAT FLINCH\n\n22x13 GRID OF TILES PUSHED OUTWARD FROM A FIXED\nCENTER "PRESSURE POINT" — TILES CLOSER TO THE\nCENTER FLINCH HARDER.[SKETCH:20]
+
++ [*] sketch20 [*]
+@ sketch 20
+
++ [*] flinch [*]
+@ sketch 20
+
+// Sketch 21 - Row By Row, Off By A Hair
++ [*] sketch 21 [*]
+- SKETCH 21: ROW BY ROW, OFF BY A HAIR\n\n90 HORIZONTAL BANDS. LIGHTNESS STEPS BY A FIXED\nPRIME NUMBER PER ROW INSTEAD OF RANDOM JITTER —\nDRIFT WITH A HIDDEN PATTERN.[SKETCH:21]
+
++ [*] sketch21 [*]
+@ sketch 21
+
++ [*] off by a hair [*]
+@ sketch 21
+
+// Sketch 22 - A Weather Report In One Shape
++ [*] sketch 22 [*]
+- SKETCH 22: A WEATHER REPORT IN ONE SHAPE\n\nA SINGLE DEFORMED BLOB WHOSE SILHOUETTE ENCODES\nTEMPERATURE, WIND, AND HUMIDITY AS BUMPS AND FILL\nCOLOR — NO CHARTS, NO ICONS.[SKETCH:22]
+
++ [*] sketch22 [*]
+@ sketch 22
+
++ [*] weather [*]
+@ sketch 22
+
+// Sketch 23 - Red Says "Cold"
++ [*] sketch 23 [*]
+- SKETCH 23: RED SAYS "COLD"\n\nHUGE TYPOGRAPHY SPELLING "COLD", FILLED WITH THE\nHOTTEST RED GRADIENT ON THE SITE. A DELIBERATE\nCONTRADICTION.[SKETCH:23]
+
++ [*] sketch23 [*]
+@ sketch 23
+
++ [*] cold [*]
+@ sketch 23
+
+// Sketch 24 - Ninety Lines, One Liar
++ [*] sketch 24 [*]
+- SKETCH 24: NINETY LINES, ONE LIAR\n\n90 PERFECTLY STRAIGHT HORIZONTAL LINES. ONE, PICKED\nAT RANDOM, IS SECRETLY A JAGGED ZIGZAG WEARING A\nSTRAIGHT LINE'S POSITION.[SKETCH:24]
+
++ [*] sketch24 [*]
+@ sketch 24
+
++ [*] liar [*]
+@ sketch 24
+
+// Sketch 25 - The Inward Tide
++ [*] sketch 25 [*]
+- SKETCH 25: THE INWARD TIDE\n\n60 HORIZONTAL WAVE STRIPES FOLD TOWARD A CENTRAL\nVERTICAL SEAM INSTEAD OF A HORIZON — THE TIDE\nPULLS SIDEWAYS, NOT DOWN.[SKETCH:25]
+
++ [*] sketch25 [*]
+@ sketch 25
+
++ [*] tide [*]
+@ sketch 25
+
+// Sketch 26 - Whisper Network
++ [*] sketch 26 [*]
+- SKETCH 26: WHISPER NETWORK\n\n90x50 CELLULAR GRID. EACH CELL AVERAGES ITSELF\nWITH TWO RANDOM NEIGHBORS OVER 45 SIMULATED\nFRAMES UNTIL COLOR REGIONS BLUR TOGETHER.[SKETCH:26]
+
++ [*] sketch26 [*]
+@ sketch 26
+
++ [*] whisper [*]
+@ sketch 26
+
+// Sketch 27 - The Pause Button
++ [*] sketch 27 [*]
+- SKETCH 27: THE PAUSE BUTTON\n\nA GRID THAT LOOKS LIKE IT'S MID-SPIN, WITH BAKED\nMOTION-BLUR TRAILS — BUT THERE IS NO ANIMATION\nLOOP. THE MOTION NEVER HAPPENED.[SKETCH:27]
+
++ [*] sketch27 [*]
+@ sketch 27
+
++ [*] pause [*]
+@ sketch 27
+
+// Sketch 28 - Two Textures, One Seam
++ [*] sketch 28 [*]
+- SKETCH 28: TWO TEXTURES, ONE SEAM\n\nLEFT HALF IS A WOVEN CROSSHATCH FABRIC PATTERN.\nRIGHT HALF IS CRACKED, DRY-EARTH CELLS. ONE RED\nSEAM DOWN THE MIDDLE.[SKETCH:28]
+
++ [*] sketch28 [*]
+@ sketch 28
+
++ [*] seam [*]
+@ sketch 28
+
+// Sketch 29 - The Repeated Guest
++ [*] sketch 29 [*]
+- SKETCH 29: THE REPEATED GUEST\n\n20x14 GRID OF RANDOM RED SHADES. EXACTLY ONE\nSHADE PER ROW REPEATS IN THE CELL DIRECTLY NEXT\nTO IT — AN UNINVITED DUPLICATE GUEST.[SKETCH:29]
+
++ [*] sketch29 [*]
+@ sketch 29
+
++ [*] repeated guest [*]
+@ sketch 29
+
+// Sketch 30 - Triangles Keeping Distance
++ [*] sketch 30 [*]
+- SKETCH 30: TRIANGLES KEEPING DISTANCE\n\n90 SMALL TRIANGLES SPACED ALONG A GROWING SPIRAL\nPATH SO NONE OF THEM EVER TOUCH.[SKETCH:30]
+
++ [*] sketch30 [*]
+@ sketch 30
+
++ [*] keeping distance [*]
+@ sketch 30
+
+// Sketch 31 - Objects Erased, Shadows Kept
++ [*] sketch 31 [*]
+- SKETCH 31: OBJECTS ERASED, SHADOWS KEPT\n\nCAST SHADOWS FOR A SPHERE, A CUBE, A CHAIR, AND\nA BIRD IN FLIGHT — BUT NONE OF THE FOUR OBJECTS\nARE EVER ACTUALLY DRAWN.[SKETCH:31]
+
++ [*] sketch31 [*]
+@ sketch 31
+
++ [*] erased [*]
+@ sketch 31

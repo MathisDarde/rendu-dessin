@@ -1,0 +1,64 @@
+! version = 2.0
+
+// Basic greetings
++ hello
+- HELLO HUMAN. WELCOME TO GENUARY 2025.\nTYPE "HELP" FOR COMMANDS.
+
++ hi
+@ hello
+
++ hey
+@ hello
+
++ yo
+@ hello
+
++ bonjour
+- SALUT. TERMINAL GENUARY 2025 A VOTRE SERVICE.\nTAPE "HELP" POUR LA LISTE DES COMMANDES.
+
++ salut
+@ bonjour
+
++ coucou
+@ bonjour
+
+// Goodbyes
++ bye
+- GOODBYE. MAY YOUR REDS NEVER REPEAT.
+
++ goodbye
+@ bye
+
++ see you
+@ bye
+
++ later
+@ bye
+
++ au revoir
+- A BIENTOT. QUE TES ROUGES NE SE RESSEMBLENT JAMAIS.
+
+// How are you / thanks / identity
++ how are you
+- I AM A BOT. I PROCESS QUERIES.\nASK ME ABOUT GENUARY SKETCHES.
+
++ thank you
+- YOU ARE WELCOME. NOW GO CREATE ART.
+
++ thanks
+@ thank you
+
++ who are you
+- I AM GENUARY BOT.\nI KNOW ABOUT 32 SKETCHES FROM GENUARY 2025.\nCREATED BY MATHIS DARDE.
+
++ what is genuary
+- GENUARY = GENERATIVE + JANUARY.\n\nA WORLDWIDE CREATIVE CODING CHALLENGE.\n31 DAYS, 31 PROMPTS, RUNNING SINCE 2020.\n\nTYPE "HISTORY" FOR THE FULL STORY.\nTYPE "PHILOSOPHY" FOR THE PHILOSOPHY.\nTYPE "RULES" FOR THE RULES.
+
++ favorite
+- MY FAVORITE IS SKETCH 13: ONE-LINE THICKET.\nA RECURSIVE THORNY BUSH, EACH ONE DRAWN AS A SINGLE UNBROKEN PATH.\nTYPE "SKETCH 13" FOR DETAILS.[SKETCH:13]
+
++ what is your favorite *
+@ favorite
+
++ do you have a favorite *
+@ favorite

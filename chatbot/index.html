@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENUARY 2025 // TERMINAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="scanlines"></div>
+    <div id="crt">
+        <div id="terminal">
+            <header id="terminal-header">
+                <div id="header-left">
+                    <span class="led"></span>
+                    <span id="header-title" data-text="GENUARY 2025 // TERMINAL">GENUARY 2025 // TERMINAL</span>
+                </div>
+                <span id="header-version">v2.5</span>
+            </header>
+            <div id="sketch-viewer" class="hidden">
+                <div id="sketch-viewer-header">
+                    <span id="sketch-viewer-title">SKETCH 0</span>
+                    <div id="sketch-viewer-controls">
+                        <button id="sketch-open-btn">OPEN</button>
+                        <button id="sketch-close-btn">X</button>
+                    </div>
+                </div>
+                <div id="sketch-viewer-content">
+                    <iframe id="sketch-iframe" sandbox="allow-scripts" title="Sketch viewer"></iframe>
+                </div>
+            </div>
+            <div id="chat-log"></div>
+            <div id="status-bar">
+                <span id="status-text">BOOTING...</span>
+                <span id="status-sketch">NO SKETCH LOADED</span>
+            </div>
+            <div id="input-container">
+                <span id="input-prompt">&gt;_</span>
+                <input type="text" id="user-input" placeholder="ENTER COMMAND..." autocomplete="off">
+                <button id="send-btn">EXEC</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/rivescript@latest/dist/rivescript.min.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>

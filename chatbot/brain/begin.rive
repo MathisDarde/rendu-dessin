@@ -1,0 +1,41 @@
+! version = 2.0
+
+// Bot configuration
+! var name = GENUARY BOT
+! var author = MATHIS DARDE
+! var version = 1.0
+
+// Substitutions
+! sub whats = what is
+! sub dont = do not
+! sub cant = cannot
+! sub wont = will not
+! sub im = i am
+! sub ive = i have
+! sub id = i would
+! sub youre = you are
+! sub youve = you have
+! sub youll = you will
+! sub hes = he is
+! sub shes = she is
+! sub theyre = they are
+! sub theyve = they have
+! sub weve = we have
+! sub were = we are
+! sub isnt = is not
+! sub arent = are not
+! sub wasnt = was not
+! sub werent = were not
+! sub havent = have not
+! sub hasnt = has not
+! sub hadnt = had not
+! sub whos = who is
+! sub whod = who would
+! sub wholl = who will
+! sub whatll = what will
+! sub wheres = where is
+! sub whens = when is
+! sub hows = how is
+! sub thats = that is
+! sub theres = there is
+! sub heres = here is
